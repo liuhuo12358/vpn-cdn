@@ -51,19 +51,45 @@ proxies:
   port: 443
   server: 149.22.87.241
   type: ss
-- name: 🇯🇵 日本 | JPN
-  password: cd603f8d-4724-411d-a6d8-5db36689d05e
-  port: 57180
-  server: media.gosthk.site
-  skip-cert-verify: true
-  sni: media.gosthk.site
-  type: anytls
+- alterId: '1'
+  cipher: auto
+  name: 🇯🇵JP_1|5.0MB/s
+  network: tcp
+  port: 28787
+  server: qdiysly-g05.jp06-jz-vm0.entry.fr0528.art
+  servername: qdiysly-g05.jp06-jz-vm0.entry.fr0528.art
+  skip-cert-verify: false
+  tls: true
+  type: vmess
   udp: true
-- name: '🇯🇵 日本 | JPN #1'
-  password: 2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8
-  port: 20022
-  server: sclass-c2.catcat321.com
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  xudp: true
+- name: 🇯🇵JP_2|3.5MB/s
+  port: 443
+  server: fan.571589.xyz
   skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
+  sni: fan.571589.xyz
+  tls: true
+  type: http
   udp: true
+  x-toolall-mihomo: true
+- name: 🇯🇵JP_3|2.4MB/s
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  skip-cert-verify: true
+  type: socks5
+  username: paZFN3JA
+- name: 🇯🇵JP_4|3.5MB/s
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  type: socks5
+  username: tB4vN7qP
+- name: 🇯🇵JP_5|2.5MB/s
+  port: 343
+  server: 133.18.200.207
+  skip-cert-verify: true
+  tls: true
+  type: http
