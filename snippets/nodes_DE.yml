@@ -5,23 +5,3 @@ proxies:
   port: 8388
   server: 57.129.113.16
   type: ss
-- alpn:
-  - h2
-  grpc-opts:
-    grpc-service-name: trgrpc
-  name: 🇩🇪 德国 | DEU 9
-  network: grpc
-  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
-  port: 8228
-  server: 170.168.5.149
-  skip-cert-verify: true
-  sni: msl-fl-100.marshonet.store
-  type: trojan
-  udp: true
-- name: '🇩🇪 德国 | DEU #9'
-  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
-  port: 8228
-  server: 170.168.5.149
-  skip-cert-verify: true
-  sni: msl-fl-100.marshonet.store
-  type: trojan
