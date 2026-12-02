@@ -7,24 +7,11 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #4'
-  password: 8ea3b839-a364-4402-992d-aa6b5d3d2166
-  port: 4444
-  server: 48.102.214.173
-  sni: fl1.edgeport.cloud
-  tls: false
-  type: hysteria2
 - cipher: chacha20-ietf-poly1305
   name: 🇺🇸[www.v2nodes.com] ss-US-1620...
   password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
   port: 42878
   server: 23.230.52.119
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1616...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.150.152.38
   type: ss
 - cipher: aes-256-gcm
   name: 🇺🇸[www.v2nodes.com] ss-US-1615...
@@ -38,6 +25,38 @@ proxies:
   port: 19999
   server: 38.128.66.32
   type: ss
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  network: xhttp
+  port: 443
+  server: 193.233.251.34
+  servername: reanimation.gosru.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2a07c99d-33aa-47aa-be92-f8a08de621a5
+  xhttp-opts:
+    host: reanimation.gosru.com
+    mode: stream-one
+    path: /plru/
+    sc-max-each-post-bytes: 1000000
+    x-padding-bytes: 64-256
+- alterId: 0
+  cipher: auto
+  http-opts:
+    method: GET
+    path:
+    - /
+  name: '🇺🇸 美国 | USA #1'
+  network: http
+  port: 44441
+  server: 192.220.47.85
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: de4e0335-2a3b-4006-d746-c939fa85fdc3
 - alterId: 0
   cipher: auto
   http-opts:
@@ -56,40 +75,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: unsafe
-  name: '🇺🇸 美国 | USA #4'
-  network: xhttp
-  port: 443
-  server: 188.114.98.0
-  servername: wnl.bootless.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 00799b08-1090-4ed3-bec0-0fa26816a703
-  xhttp-opts:
-    host: wnl.bootless.ru
-    mode: auto
-    path: /api/v2/stream
-- client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #5'
-  network: ws
-  port: 443
-  server: 151.101.129.242
-  servername: ghosts-spasm.quick-cdn.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: da546ae1-49ee-4d95-9727-49708192125b
-  ws-opts:
-    headers:
-      Host: ghosts-spasm.quick-cdn.net
-    path: /ws
-- alpn:
-  - ''
-  alterId: 0
+- alterId: 0
   cipher: auto
   http-opts:
     headers:
@@ -97,82 +83,155 @@ proxies:
       - down-cdn.dingtalk.com
     method: GET
     path:
-    - /QQqun-737805443
-  name: '🇺🇸 美国 | USA #6'
+    - /x
+  name: '🇺🇸 美国 | USA #4'
   network: http
-  port: 1288
-  server: 107.175.76.215
+  port: 52080
+  server: 172.245.106.236
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 29a72eac-a4d1-4526-8fa0-d3ecc4e38b44
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #7'
-  network: xhttp
-  port: 443
-  server: vvvv.000-4.kdns.fr
-  servername: vvvv.000-4.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  xhttp-opts:
-    host: vvvv.000-4.kdns.fr
-    mode: auto
-    path: /1GW9HhXbMLBqRcqr4PeJdwP0bZt
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #8'
+  name: '🇺🇸 美国 | USA #5'
   network: ws
   port: 443
-  server: vvvvvvvv.1129-0.kdns.fr
-  servername: vvvvvvvv.1129-0.kdns.fr
+  server: 3.66-02.kdns.fr
+  servername: 3.66-02.kdns.fr
   tls: true
   type: vless
   udp: true
   uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
   ws-opts:
     headers:
-      Host: vvvvvvvv.1129-0.kdns.fr
-    path: /WszDPCAg5aSGUcUART0iRzqa
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #9'
-  network: ws
-  port: 80
-  server: yg6.ygkkk.dpdns.org
-  servername: argo.235697.xyz
-  skip-cert-verify: true
-  tls: false
-  type: vmess
+      Host: 3.66-02.kdns.fr
+    path: /75ORQgNr6jZIslIsSj
+- cipher: xchacha20-ietf-poly1305
+  name: '🇺🇸 美国 | USA #6'
+  password: YOaeB/KcPmyCCBCDKP0cJl4D0HOVOzjGgl+eFsLr9wM=
+  port: 37501
+  server: dlc.deltapc.digital
+  type: ss
   udp: true
-  uuid: 3c75a551-81d6-46d0-876d-79519719bb22
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #7'
+  network: ws
+  port: 443
+  server: adheres-scruple.quick-cdn.net
+  servername: adheres-scruple.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7443ec9d-4ded-409b-ac14-a20328502c13
   ws-opts:
     headers:
-      Host: argo.235697.xyz
-    path: 3c75a551-81d6-46d0-876d-79519719bb22-vm
+      Host: adheres-scruple.quick-cdn.net
+    path: /ws
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #8'
+  network: ws
+  port: 443
+  server: 199.232.153.242
+  servername: minimize-evenness.cdn-content.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a375fa6a-bef7-4f71-92f0-17976e5afaac
+  ws-opts:
+    headers:
+      Host: minimize-evenness.cdn-content.com
+    path: /ws
+- cipher: 2022-blake3-aes-128-gcm
+  name: '🇺🇸 美国 | USA #9'
+  password: 1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg==
+  port: 44326
+  server: 68.164.50.198
+  type: ss
+  udp: true
 - alpn:
   - http/1.1
   client-fingerprint: android
   name: '🇺🇸 美国 | USA #10'
   network: xhttp
   port: 443
-  server: ccccc.88-02.kdns.fr
-  servername: ccccc.88-02.kdns.fr
+  server: dddd.5t-5g.kdns.fr
+  servername: dddd.5t-5g.kdns.fr
   tls: true
   type: vless
   udp: true
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  uuid: 9174f62f-cf1a-44b1-a37d-5459ef05880d
   xhttp-opts:
-    host: ccccc.88-02.kdns.fr
+    host: dddd.5t-5g.kdns.fr
     mode: auto
-    path: /1GW9HhXbMLBqRcqr4PeJdwP0bZt
+    path: /LajgtoSYLrSRcs0
+- client-fingerprint: firefox
+  name: '🇺🇸 美国 | USA #11'
+  network: ws
+  port: 443
+  server: 146.75.117.242
+  servername: barbered-mattocks.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: c9c52e8d-1866-4dee-8f54-fa8c625c3ac1
+  ws-opts:
+    headers:
+      Host: barbered-mattocks.video-streams.org
+    path: /ws
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #12'
+  network: ws
+  port: 443
+  server: qqqqqqq.33-02.kdns.fr
+  servername: qqqqqqq.33-02.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  ws-opts:
+    headers:
+      Host: qqqqqqq.33-02.kdns.fr
+    path: /WszDPCAg5aSGUcUART0iRzqa
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #13'
+  network: xhttp
+  port: 443
+  server: b.44-09.kdns.fr
+  servername: b.44-09.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9174f62f-cf1a-44b1-a37d-5459ef05880d
+  xhttp-opts:
+    host: b.44-09.kdns.fr
+    mode: auto
+    path: /uTC3KTagamfsnrtXsFALTOG
+- client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.LwOwcGQ24p-ne8tLA6DELzP9NwYoufq6IVfli_kb5CQ
+  name: '🇺🇸 美国 | USA #14'
+  network: tcp
+  port: 34600
+  server: lilliillliilliill---x------a--s--s.toyotacamry2026.ir
+  servername: login.zanjanphone.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: ca804755-d32b-42fa-ac1b-367a0af04279
+  ws-opts:
+    headers:
+      Host: lilliillliilliill---x------a--s--s.toyotacamry2026.ir
+    path: /
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
