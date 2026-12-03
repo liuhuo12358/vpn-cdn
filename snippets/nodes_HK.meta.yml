@@ -1,21 +1,5 @@
 proxies:
-- name: 🇭🇰234893 | ⚡️Telegram = t.me/S...
-  password: alvin9999.com
-  port: 34567
-  server: 42.200.231.107
-  skip-cert-verify: false
-  sni: quick.634570.xyz
-  tls: false
-  type: hysteria2
-- name: 🇭🇰234951 | ⚡️Telegram = t.me/S...
-  password: alvin9999.com
-  port: 34567
-  server: quick.634570.xyz
-  skip-cert-verify: false
-  sni: quick.634570.xyz
-  tls: false
-  type: hysteria2
-- name: Tel-@ProxyMtAlpha🐻 8
+- name: '@ConfigV2RayNG 🇭🇰'
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
@@ -36,7 +20,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #1'
+  name: '🇭🇰 香港 | HKG #2'
   network: ws
   port: 23026
   server: 47.244.120.197
@@ -49,33 +33,40 @@ proxies:
     headers:
       Host: 47.244.120.197
     path: /arki
-- alpn:
-  - ''
-  alterId: 0
+- alterId: 0
   cipher: auto
   name: '🇭🇰 香港 | HKG #3'
   network: ws
-  port: 14455
-  server: 187.54.52.254
+  port: 36703
+  server: 47.244.120.197
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
   ws-opts:
-    path: /vm
-- cipher: 2022-blake3-aes-256-gcm
-  name: '🇭🇰 香港 | HKG #5'
-  password: bm0OMtdY8v/SOYzAqxukrpdVELY5HyuGwyw5kc4MsDI=
-  port: 30115
-  server: 187.54.52.254
-  type: ss
-  udp: true
-- name: 🇭🇰 香港 | HKG 6
-  password: XiGiYxegklqVtxCyWtIvVPyn5dv/QZDD7QKO5hvFy34=
-  port: 16575
-  server: 187.54.52.254
+    path: /arki
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #4'
+  network: ws
+  port: 443
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
   skip-cert-verify: true
-  sni: www.lovelive-anime.jp
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
+- name: 🇭🇰 香港 | HKG 5
+  password: 8b29d12c-cba2-4024-9c2b-22852a2261ad
+  port: 57180
+  server: sfu.gosthk.site
+  skip-cert-verify: true
+  sni: sfu.gosthk.site
   type: anytls
   udp: true
