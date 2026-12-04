@@ -1,13 +1,13 @@
 proxies:
 - client-fingerprint: unsafe
-  encryption: none
-  name: '🇯🇵[www.v2nodes.com] vless-JP-1... #1'
+  name: '🇯🇵 日本 | JPN #1'
   network: ws
   port: 443
-  server: 104.18.153.10
+  server: 193.111.30.37
   servername: jp3.yohototo.top
   tls: true
   type: vless
+  udp: true
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   ws-opts:
     headers:
@@ -25,36 +25,3 @@ proxies:
   port: 80
   server: 84.247.155.196
   type: ss
-- cipher: aes-128-gcm
-  name: 🇯🇵[www.v2nodes.com] ss-JP-5141...
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.204
-  type: ss
-- cipher: aes-128-gcm
-  name: 🇯🇵[www.v2nodes.com] ss-JP-1291...
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.240
-  type: ss
-- cipher: aes-128-gcm
-  name: 🇯🇵[www.v2nodes.com] ss-JP-9223...
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.241
-  type: ss
-- cipher: aes-128-gcm
-  name: '🇯🇵 日本 | JPN #1'
-  password: nz5ZH0UdJ3ETvoF48hSwtxbp
-  port: 443
-  server: a.xstupid.com
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 | JPN 2
-  password: 1ed4c40e-8631-40cf-9c84-7960b41e8bd4
-  port: 57180
-  server: media.gosthk.site
-  skip-cert-verify: true
-  sni: media.gosthk.site
-  type: anytls
-  udp: true

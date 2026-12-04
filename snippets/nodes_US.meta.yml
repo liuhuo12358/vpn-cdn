@@ -7,8 +7,20 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #3'
+  network: tcp
+  port: 443
+  server: 199.102.217.41
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
+  ws-opts:
+    path: /
 - client-fingerprint: firefox
-  name: '🇺🇸[www.v2nodes.com] vless-US-1... #5'
+  name: '🇺🇸[www.v2nodes.com] vless-US-1... #4'
   network: ws
   port: 443
   server: 146.75.117.242
@@ -30,7 +42,25 @@ proxies:
   name: 🇺🇸[www.v2nodes.com] ss-US-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 137.184.89.151
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇺🇸[www.v2nodes.com] ss-US-1615... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 38.128.66.32
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇺🇸[www.v2nodes.com] ss-US-1551...
+  password: kDWvXYZoTBcGkC4
+  port: 8881
+  server: 15.204.246.108
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇺🇸[www.v2nodes.com] ss-US-1544...
+  password: FoOiGlkAA9yPEGP
+  port: 7307
+  server: 15.204.246.132
   type: ss
 - cipher: aes-256-gcm
   name: 🇺🇸[www.v2nodes.com] ss-US-1539...
@@ -58,15 +88,40 @@ proxies:
   tls: true
   type: http
   username: 16955d72-1794-11f0-a035-f23c95b6f51d
-- name: '🇺🇸 美国 | USA #1'
+- client-fingerprint: chrome
+  name: '🇷🇺 俄罗斯 | RUS #1'
   network: ws
-  port: 8080
-  server: 104.18.30.133
-  tls: false
+  port: 8443
+  server: 45.139.184.183
+  servername: senflarelink-node-2ott2x.pages.dev
+  tls: true
   type: vless
   udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
   ws-opts:
     headers:
-      Host: free.nadun.store
+      Host: senflarelink-node-2ott2x.pages.dev
+    path: /flow=
+- client-fingerprint: firefox
+  name: '🇺🇸 美国 | USA #4'
+  network: ws
+  port: 2083
+  server: 8.47.69.6
+  servername: newwk1.f1w.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  ws-opts:
+    headers:
+      Host: newwk1.f1w.de5.net
     path: /
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #6'
+  network: none
+  port: 47116
+  server: 43.173.67.42
+  tls: false
+  type: vmess
+  uuid: fc3347e2-007d-4cad-fe28-3d80672c3ccc
