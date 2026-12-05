@@ -103,9 +103,21 @@ proxies:
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1608...
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   port: 443
-  server: 47.254.171.1
+  server: 89.127.4.161
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  port: 8388
+  server: 57.129.113.16
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1247...
+  password: RexnBgU7EV5ADxG
+  port: 7001
+  server: 213.202.208.199
   type: ss
 - name: US_speednode_0027
   port: 443
@@ -116,59 +128,41 @@ proxies:
   udp: true
 - alpn:
   - h2
-  - http/1.1
-  client-fingerprint: chrome
-  http-opts:
-    headers:
-      Host:
-      - amp-api.games.apple.com
-    method: GET
-    path:
-    - /
-  name: '🇩🇪 德国 | DEU #4'
-  network: http
-  port: 39011
-  server: 63.189.233.45
-  servername: 63.189.233.45
-  tls: true
-  type: vless
-  udp: true
-  uuid: eb4732c1-b7c4-4dae-8d6d-ca0237fcc831
-- name: '🇩🇪 德国 | DEU #5'
-  network: ws
-  port: 80
-  server: gery.dimoby.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
-  ws-opts:
-    headers:
-      Host: gery.dimoby.ir
-    path: /WEbSOCKLET
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #6'
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-  port: 443
-  server: 89.127.4.161
-  type: ss
-  udp: true
-- alpn:
-  - h2
   client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #7'
+  name: 🇩🇪DE_3|1.4MB/s
   network: xhttp
   port: 443
-  server: alderbloom.gerqix.online
-  servername: inlet.gerqix.online
+  server: 212.16.92.54
+  servername: mother-earth.fyi
   tls: true
   type: vless
   udp: true
-  uuid: b657eb3a-4e0f-41e2-9b97-e82652fde245
+  uuid: 6cf23cdc-8797-473d-9fc6-634a76439cf9
   xhttp-opts:
-    host: inlet.gerqix.online
+    host: mother-earth.fyi
     mode: packet-up
-    path: /api/de4/preview/
+    path: /api/v1/uploadFile
+    x-padding-bytes: 100-1000
+    x-padding-key: _dc
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: query
+- name: 🇩🇪DE_7|2.6MB/s
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: '🇩🇪 德国 | DEU #1'
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
 - name: DE_speednode_0003
   password: None
   port: 443
