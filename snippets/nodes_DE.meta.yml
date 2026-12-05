@@ -44,36 +44,51 @@ proxies:
   tls: true
   type: vless
   uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  network: grpc
+  port: 443
+  server: 179.254.166.8
+  servername: rankbackoff.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
   port: 49313
   server: 159.195.207.238
   tls: false
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+- name: 🇩🇪[www.v2nodes.com] vless-DE-6...
+  network: ws
+  port: 80
+  server: 57.129.41.216
+  tls: false
+  type: vless
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  ws-opts:
+    headers:
+      Host: ov-germany1.09vpn.com
+    path: /vless/
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #1'
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.149.216
   type: ss
-  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  name: 🇩🇪[www.v2nodes.com] ss-DE-4959...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.128.109
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.170.95
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: 47.254.143.169
+  server: 47.254.170.95
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1608...
@@ -87,27 +102,87 @@ proxies:
   port: 8388
   server: 57.129.113.16
   type: ss
-- name: US_speednode_0027
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  encryption: none
+  name: 🇩🇪DE_4|2.2MB/s
+  network: xhttp
   port: 443
-  server: 172.64.69.89
+  server: 212.16.92.54
+  servername: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6cf23cdc-8797-473d-9fc6-634a76439cf9
+  xhttp-opts:
+    host: mother-earth.fyi
+    mode: packet-up
+    path: /api/v1/uploadFile
+    reuse-settings:
+      c-max-reuse-times: 16-32
+      h-keep-alive-period: 300
+      h-max-request-times: 30-60
+      h-max-reusable-secs: 60-180
+      max-connections: 32-64
+    x-padding-bytes: 100-1000
+    x-padding-key: _dc
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: query
+  xudp: true
+- name: 🇩🇪DE_5|2.9MB/s
+  port: 443
+  server: 149.36.50.129
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- name: DK_speednode_0006
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: 🇩🇪 德国 | DEU 2
+  network: grpc
+  port: 443
+  server: 179.254.166.7
+  servername: slotsecondary.cleanfoodshop.org
   tls: true
-  type: http
+  type: vless
   udp: true
-- name: 🇩🇪DE_3|3.0MB/s
-  port: 12345
-  server: 141.147.19.47
+  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 3
+  port: 5382
+  server: dashboard.abdshop.top
   skip-cert-verify: true
-  type: http
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 34e168e5-61d8-4ec5-8331-bfdc76178137
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #7'
+  network: ws
+  port: 443
+  server: xray-c02-3pkt1e.cranl.net
+  servername: xray-c02-3pkt1e.cranl.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370
+  ws-opts:
+    headers:
+      Host: xray-c02-3pkt1e.cranl.net
+    path: /vless
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #8'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 63.181.34.29
+  type: ss
+  udp: true
 - client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #5'
+  name: '🇩🇪 德国 | DEU #11'
   network: xhttp
   port: 443
   server: 107.150.93.52
@@ -118,25 +193,26 @@ proxies:
   uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
   xhttp-opts:
     path: /
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #2'
+  network: grpc
+  port: 443
+  server: 179.254.166.7
+  servername: slotsecondary.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 6
-  port: 5390
-  server: 94.182.145.114
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #6'
+  name: '🇩🇪 德国 | DEU #3'
   network: tcp
-  port: 5390
-  server: 94.182.145.114
+  port: 5382
+  server: dashboard.abdshop.top
   tls: false
   type: vmess
-  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
+  uuid: 34e168e5-61d8-4ec5-8331-bfdc76178137
 - name: DE_speednode_0003
   password: None
   port: 443
