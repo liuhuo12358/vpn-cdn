@@ -1,5 +1,5 @@
 proxies:
-- name: 🇹🇼TW_1|1.0MB/s
+- name: 🇹🇼[www.v2nodes.com] trojan-TW-...
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -7,27 +7,7 @@ proxies:
   skip-cert-verify: true
   sni: zhilegelian444.bpca2026.top
   type: trojan
-  udp: true
   ws-opts:
     headers:
       Host: zhilegelian444.bpca2026.top
     path: /images
-- name: '🇹🇼[www.v2nodes.com] trojan-TW-... #1'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: t2w2t2w2.bpca2026.top
-  skip-cert-verify: true
-  sni: t2w2t2w2.bpca2026.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: t2w2t2w2.bpca2026.top
-    path: /images
-- name: '🇹🇼 🇨🇳 台湾 | TWN #1'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 85.237.207.141
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan

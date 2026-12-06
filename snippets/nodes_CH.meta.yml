@@ -17,3 +17,12 @@ proxies:
   port: 19999
   server: 79.127.184.104
   type: ss
+- auth: 224KGDpajJ8B4SYqxtC-lfh2
+  name: '🇨🇱 智利 | CHL #1'
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 443
+  server: starlink-cl.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2

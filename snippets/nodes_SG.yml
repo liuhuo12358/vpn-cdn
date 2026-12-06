@@ -29,7 +29,7 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- name: '🏳[www.v2nodes.com] trojan- #1'
+- name: '🇸🇬[www.v2nodes.com] trojan-SG #1'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -41,29 +41,11 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: 🇲🇾 马来西亚 | MYS 3
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 213.239.156.175
+- name: '🇸🇬 新加坡 | SGP #10'
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 14443
+  server: starlink-sg1.6send.com
   skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
+  sni: www.cloudflare.com
   type: trojan
   udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- name: 🇸🇬SG_3|1.2MB/s
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 46.250.244.12
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
