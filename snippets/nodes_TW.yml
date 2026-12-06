@@ -11,3 +11,18 @@ proxies:
     headers:
       Host: zhilegelian444.bpca2026.top
     path: /images
+- client-fingerprint: chrome
+  name: 🇹🇼TW_3|1.8MB/s
+  network: ws
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 443
+  server: zhilegelian2.bpca2026.top
+  skip-cert-verify: false
+  sni: zhilegelian2.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/66.0.3359.139 Safari/537.36
+    path: /images

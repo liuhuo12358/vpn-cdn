@@ -6,17 +6,17 @@ proxies:
   server: 211.233.33.228
   type: ss
 - name: '🇰🇷 韩国 | KOR #1'
-  password: xtEhO9PxYujukjjVhHgsPhc7
+  password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
-  server: starlink-kr2.251313.xyz
+  server: starlink-kr1.251313.xyz
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
   udp: true
-- name: '🇰🇷 韩国 | KOR #3'
-  password: ya-5J_WiHKymL-bowVHNsEvs
+- name: '🇰🇷 韩国 | KOR #2'
+  password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
-  server: starlink-kr1.251313.xyz
+  server: starlink-kr2.251313.xyz
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
