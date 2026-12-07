@@ -35,23 +35,10 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 🇫🇷FR_2|1.6MB/s
-  network: tcp
+- name: 🇫🇷[www.v2nodes.com] trojan-FR-...
   password: 5GLNLmNZFM
-  port: 8443
+  port: 2083
   server: 159.194.246.98
   skip-cert-verify: false
   sni: 159.194.246.98
   type: trojan
-  udp: true
-- name: '🇫🇷 法国 | FRA #1'
-  password: 5GLNLmNZFM
-  port: 2083
-  server: 159.194.246.98
-  skip-cert-verify: true
-  sni: 159.194.246.98
-  type: trojan
-  udp: true
